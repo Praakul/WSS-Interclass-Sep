@@ -36,6 +36,7 @@ class AggNet(object):
             if args.bin_pretrained_path != None:
                 binary_model.load_pretrain_weight(args.bin_pretrained_path)
                 print("Loaded encoder pretrain weight for binary model")
+                print(f'path:{args.bin_pretrained_path}')
             
             for param in binary_model.parameters():
                 param.requires_grad = False

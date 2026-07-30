@@ -94,8 +94,8 @@ def generate_csv_from_saved_images(output_dir):
 # ------------------ Stage 3: Split CSV ------------------ #
 def split_and_save(df):
     slices_per_subject = 155
-    num_train_subjects = 237
-    num_val_subjects = 59
+    num_train_subjects = 4
+    num_val_subjects = 1
 
     num_train = slices_per_subject * num_train_subjects
     num_val = slices_per_subject * num_val_subjects
@@ -121,7 +121,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
 
     print(f"Converting NIfTI to PNG slices...")
-    subjects = sorted(os.listdir(args.input_dir))
+    subjects = sorted(os.listdir(args.input_dir))[:6] # Fractional run: only first 6 subjects
     for subject in tqdm(subjects, desc="Processing subjects"):
         process_subject(os.path.join(args.input_dir, subject), subject, args.output_dir)
 

@@ -1,0 +1,79 @@
+2026-07-30 12:04:49.369654
+Epoch    1/  50 | Cur lr: 0.001000 | Train Loss: 2.8713, CL Loss: SimMax_Foreground_intra: 1.2803, SimMax_background_intra: 1.1517, SimMin_intra_foreground_background: 0.4393
+Epoch    2/  50 | Cur lr: 0.001000 | Train Loss: 2.8918, CL Loss: SimMax_Foreground_intra: 1.2707, SimMax_background_intra: 1.1818, SimMin_intra_foreground_background: 0.4393
+Epoch    2/  50 | Val Loss: 0.0643, CL Loss: SimMax_Foreground_intra: 0.0373, SimMax_background_intra: 0.0263, SimMin_intra_foreground_background: 0.0006
+>>> Saved best model at epoch 2 with val Loss 0.0643
+Epoch    3/  50 | Cur lr: 0.001000 | Train Loss: 2.8681, CL Loss: SimMax_Foreground_intra: 1.2611, SimMax_background_intra: 1.1816, SimMin_intra_foreground_background: 0.4254
+Epoch    4/  50 | Cur lr: 0.001000 | Train Loss: 2.8089, CL Loss: SimMax_Foreground_intra: 1.2407, SimMax_background_intra: 1.1501, SimMin_intra_foreground_background: 0.4181
+Epoch    4/  50 | Val Loss: 0.0643, CL Loss: SimMax_Foreground_intra: 0.0373, SimMax_background_intra: 0.0263, SimMin_intra_foreground_background: 0.0006
+Epoch    5/  50 | Cur lr: 0.001000 | Train Loss: 2.8115, CL Loss: SimMax_Foreground_intra: 1.2382, SimMax_background_intra: 1.1541, SimMin_intra_foreground_background: 0.4193
+Epoch    6/  50 | Cur lr: 0.001000 | Train Loss: 2.8332, CL Loss: SimMax_Foreground_intra: 1.2430, SimMax_background_intra: 1.1618, SimMin_intra_foreground_background: 0.4285
+Epoch    6/  50 | Val Loss: 0.0642, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0264, SimMin_intra_foreground_background: 0.0006
+>>> Saved best model at epoch 6 with val Loss 0.0642
+Epoch    7/  50 | Cur lr: 0.001000 | Train Loss: 2.9323, CL Loss: SimMax_Foreground_intra: 1.2816, SimMax_background_intra: 1.2040, SimMin_intra_foreground_background: 0.4467
+Epoch    8/  50 | Cur lr: 0.001000 | Train Loss: 2.7715, CL Loss: SimMax_Foreground_intra: 1.2311, SimMax_background_intra: 1.1372, SimMin_intra_foreground_background: 0.4032
+Epoch    8/  50 | Val Loss: 0.0642, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0264, SimMin_intra_foreground_background: 0.0006
+Epoch    9/  50 | Cur lr: 0.001000 | Train Loss: 2.8233, CL Loss: SimMax_Foreground_intra: 1.2364, SimMax_background_intra: 1.1623, SimMin_intra_foreground_background: 0.4246
+Epoch   10/  50 | Cur lr: 0.001000 | Train Loss: 2.8639, CL Loss: SimMax_Foreground_intra: 1.2598, SimMax_background_intra: 1.1726, SimMin_intra_foreground_background: 0.4316
+Epoch   10/  50 | Val Loss: 0.0642, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0264, SimMin_intra_foreground_background: 0.0006
+Epoch   11/  50 | Cur lr: 0.000999 | Train Loss: 2.8718, CL Loss: SimMax_Foreground_intra: 1.2630, SimMax_background_intra: 1.1750, SimMin_intra_foreground_background: 0.4338
+Epoch   12/  50 | Cur lr: 0.000996 | Train Loss: 2.8826, CL Loss: SimMax_Foreground_intra: 1.2684, SimMax_background_intra: 1.1840, SimMin_intra_foreground_background: 0.4302
+Epoch   12/  50 | Val Loss: 0.0642, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0264, SimMin_intra_foreground_background: 0.0006
+Epoch   13/  50 | Cur lr: 0.000991 | Train Loss: 2.8342, CL Loss: SimMax_Foreground_intra: 1.2360, SimMax_background_intra: 1.1664, SimMin_intra_foreground_background: 0.4319
+Epoch   14/  50 | Cur lr: 0.000984 | Train Loss: 2.7946, CL Loss: SimMax_Foreground_intra: 1.2586, SimMax_background_intra: 1.1431, SimMin_intra_foreground_background: 0.3929
+Epoch   14/  50 | Val Loss: 0.0643, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0265, SimMin_intra_foreground_background: 0.0006
+Epoch   15/  50 | Cur lr: 0.000976 | Train Loss: 2.8070, CL Loss: SimMax_Foreground_intra: 1.2405, SimMax_background_intra: 1.1391, SimMin_intra_foreground_background: 0.4273
+Epoch   16/  50 | Cur lr: 0.000965 | Train Loss: 2.7472, CL Loss: SimMax_Foreground_intra: 1.2208, SimMax_background_intra: 1.1326, SimMin_intra_foreground_background: 0.3938
+Epoch   16/  50 | Val Loss: 0.0643, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0265, SimMin_intra_foreground_background: 0.0006
+Epoch   17/  50 | Cur lr: 0.000953 | Train Loss: 2.8453, CL Loss: SimMax_Foreground_intra: 1.2742, SimMax_background_intra: 1.1656, SimMin_intra_foreground_background: 0.4055
+Epoch   18/  50 | Cur lr: 0.000938 | Train Loss: 2.8159, CL Loss: SimMax_Foreground_intra: 1.2499, SimMax_background_intra: 1.1598, SimMin_intra_foreground_background: 0.4062
+Epoch   18/  50 | Val Loss: 0.0644, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   19/  50 | Cur lr: 0.000923 | Train Loss: 2.8589, CL Loss: SimMax_Foreground_intra: 1.2699, SimMax_background_intra: 1.1761, SimMin_intra_foreground_background: 0.4128
+Epoch   20/  50 | Cur lr: 0.000905 | Train Loss: 2.7882, CL Loss: SimMax_Foreground_intra: 1.2543, SimMax_background_intra: 1.1335, SimMin_intra_foreground_background: 0.4004
+Epoch   20/  50 | Val Loss: 0.0645, CL Loss: SimMax_Foreground_intra: 0.0373, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   21/  50 | Cur lr: 0.000886 | Train Loss: 2.7783, CL Loss: SimMax_Foreground_intra: 1.2371, SimMax_background_intra: 1.1447, SimMin_intra_foreground_background: 0.3965
+Epoch   22/  50 | Cur lr: 0.000865 | Train Loss: 2.7577, CL Loss: SimMax_Foreground_intra: 1.2344, SimMax_background_intra: 1.1073, SimMin_intra_foreground_background: 0.4160
+Epoch   22/  50 | Val Loss: 0.0645, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   23/  50 | Cur lr: 0.000843 | Train Loss: 2.8727, CL Loss: SimMax_Foreground_intra: 1.2766, SimMax_background_intra: 1.1652, SimMin_intra_foreground_background: 0.4309
+Epoch   24/  50 | Cur lr: 0.000820 | Train Loss: 2.8251, CL Loss: SimMax_Foreground_intra: 1.2538, SimMax_background_intra: 1.1607, SimMin_intra_foreground_background: 0.4106
+Epoch   24/  50 | Val Loss: 0.0644, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   25/  50 | Cur lr: 0.000795 | Train Loss: 2.8619, CL Loss: SimMax_Foreground_intra: 1.2575, SimMax_background_intra: 1.1848, SimMin_intra_foreground_background: 0.4196
+Epoch   26/  50 | Cur lr: 0.000769 | Train Loss: 2.8571, CL Loss: SimMax_Foreground_intra: 1.2734, SimMax_background_intra: 1.1615, SimMin_intra_foreground_background: 0.4222
+Epoch   26/  50 | Val Loss: 0.0643, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0265, SimMin_intra_foreground_background: 0.0006
+Epoch   27/  50 | Cur lr: 0.000742 | Train Loss: 2.9113, CL Loss: SimMax_Foreground_intra: 1.2775, SimMax_background_intra: 1.1893, SimMin_intra_foreground_background: 0.4444
+Epoch   28/  50 | Cur lr: 0.000714 | Train Loss: 2.8516, CL Loss: SimMax_Foreground_intra: 1.2583, SimMax_background_intra: 1.1887, SimMin_intra_foreground_background: 0.4046
+Epoch   28/  50 | Val Loss: 0.0643, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0265, SimMin_intra_foreground_background: 0.0006
+Epoch   29/  50 | Cur lr: 0.000686 | Train Loss: 2.7117, CL Loss: SimMax_Foreground_intra: 1.2147, SimMax_background_intra: 1.0979, SimMin_intra_foreground_background: 0.3991
+Epoch   30/  50 | Cur lr: 0.000656 | Train Loss: 2.7459, CL Loss: SimMax_Foreground_intra: 1.2025, SimMax_background_intra: 1.1290, SimMin_intra_foreground_background: 0.4144
+Epoch   30/  50 | Val Loss: 0.0643, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0265, SimMin_intra_foreground_background: 0.0006
+Epoch   31/  50 | Cur lr: 0.000626 | Train Loss: 2.7968, CL Loss: SimMax_Foreground_intra: 1.2360, SimMax_background_intra: 1.1485, SimMin_intra_foreground_background: 0.4123
+Epoch   32/  50 | Cur lr: 0.000596 | Train Loss: 2.8029, CL Loss: SimMax_Foreground_intra: 1.2503, SimMax_background_intra: 1.1472, SimMin_intra_foreground_background: 0.4054
+Epoch   32/  50 | Val Loss: 0.0643, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0265, SimMin_intra_foreground_background: 0.0006
+Epoch   33/  50 | Cur lr: 0.000565 | Train Loss: 2.8155, CL Loss: SimMax_Foreground_intra: 1.2458, SimMax_background_intra: 1.1560, SimMin_intra_foreground_background: 0.4137
+Epoch   34/  50 | Cur lr: 0.000534 | Train Loss: 2.8323, CL Loss: SimMax_Foreground_intra: 1.2489, SimMax_background_intra: 1.1617, SimMin_intra_foreground_background: 0.4217
+Epoch   34/  50 | Val Loss: 0.0644, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   35/  50 | Cur lr: 0.000502 | Train Loss: 2.8971, CL Loss: SimMax_Foreground_intra: 1.2817, SimMax_background_intra: 1.1875, SimMin_intra_foreground_background: 0.4280
+Epoch   36/  50 | Cur lr: 0.000471 | Train Loss: 2.8375, CL Loss: SimMax_Foreground_intra: 1.2593, SimMax_background_intra: 1.1691, SimMin_intra_foreground_background: 0.4092
+Epoch   36/  50 | Val Loss: 0.0644, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   37/  50 | Cur lr: 0.000440 | Train Loss: 2.7555, CL Loss: SimMax_Foreground_intra: 1.2344, SimMax_background_intra: 1.1162, SimMin_intra_foreground_background: 0.4050
+Epoch   38/  50 | Cur lr: 0.000409 | Train Loss: 2.9091, CL Loss: SimMax_Foreground_intra: 1.2922, SimMax_background_intra: 1.2124, SimMin_intra_foreground_background: 0.4045
+Epoch   38/  50 | Val Loss: 0.0644, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   39/  50 | Cur lr: 0.000379 | Train Loss: 2.8095, CL Loss: SimMax_Foreground_intra: 1.2421, SimMax_background_intra: 1.1601, SimMin_intra_foreground_background: 0.4073
+Epoch   40/  50 | Cur lr: 0.000349 | Train Loss: 2.8310, CL Loss: SimMax_Foreground_intra: 1.2586, SimMax_background_intra: 1.1531, SimMin_intra_foreground_background: 0.4193
+Epoch   40/  50 | Val Loss: 0.0644, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   41/  50 | Cur lr: 0.000319 | Train Loss: 2.8069, CL Loss: SimMax_Foreground_intra: 1.2413, SimMax_background_intra: 1.1564, SimMin_intra_foreground_background: 0.4091
+Epoch   42/  50 | Cur lr: 0.000291 | Train Loss: 2.8641, CL Loss: SimMax_Foreground_intra: 1.2535, SimMax_background_intra: 1.1949, SimMin_intra_foreground_background: 0.4157
+Epoch   42/  50 | Val Loss: 0.0644, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   43/  50 | Cur lr: 0.000263 | Train Loss: 2.8604, CL Loss: SimMax_Foreground_intra: 1.2657, SimMax_background_intra: 1.1592, SimMin_intra_foreground_background: 0.4355
+Epoch   44/  50 | Cur lr: 0.000236 | Train Loss: 2.8074, CL Loss: SimMax_Foreground_intra: 1.2559, SimMax_background_intra: 1.1547, SimMin_intra_foreground_background: 0.3968
+Epoch   44/  50 | Val Loss: 0.0644, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   45/  50 | Cur lr: 0.000210 | Train Loss: 2.7467, CL Loss: SimMax_Foreground_intra: 1.2064, SimMax_background_intra: 1.1502, SimMin_intra_foreground_background: 0.3902
+Epoch   46/  50 | Cur lr: 0.000185 | Train Loss: 2.7916, CL Loss: SimMax_Foreground_intra: 1.2460, SimMax_background_intra: 1.1413, SimMin_intra_foreground_background: 0.4043
+Epoch   46/  50 | Val Loss: 0.0644, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   47/  50 | Cur lr: 0.000162 | Train Loss: 2.8538, CL Loss: SimMax_Foreground_intra: 1.2595, SimMax_background_intra: 1.1827, SimMin_intra_foreground_background: 0.4116
+Epoch   48/  50 | Cur lr: 0.000140 | Train Loss: 2.7866, CL Loss: SimMax_Foreground_intra: 1.2405, SimMax_background_intra: 1.1437, SimMin_intra_foreground_background: 0.4024
+Epoch   48/  50 | Val Loss: 0.0644, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Epoch   49/  50 | Cur lr: 0.000119 | Train Loss: 2.8731, CL Loss: SimMax_Foreground_intra: 1.2833, SimMax_background_intra: 1.1816, SimMin_intra_foreground_background: 0.4082
+Epoch   50/  50 | Cur lr: 0.000100 | Train Loss: 2.7662, CL Loss: SimMax_Foreground_intra: 1.2332, SimMax_background_intra: 1.1381, SimMin_intra_foreground_background: 0.3949
+Epoch   50/  50 | Val Loss: 0.0643, CL Loss: SimMax_Foreground_intra: 0.0372, SimMax_background_intra: 0.0266, SimMin_intra_foreground_background: 0.0006
+Best model saved at epoch 6 with val loss 0.0642

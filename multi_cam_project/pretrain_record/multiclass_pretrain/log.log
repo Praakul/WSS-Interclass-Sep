@@ -1,0 +1,129 @@
+2026-07-30 11:05:36.728917
+Epoch    1/  50 | Cur lr: 0.001000 | Train Loss: 3.0018
+2026-07-30 11:05:45.589817
+Epoch    2/  50 | Cur lr: 0.001000 | Train Loss: 2.6607
+Epoch    2/  50 | Val Loss: 2.6616
+>>> Saved best model at epoch 2 with val loss 2.6616
+2026-07-30 11:05:55.673776
+Epoch    3/  50 | Cur lr: 0.001000 | Train Loss: 2.6506
+2026-07-30 11:06:04.669687
+Epoch    4/  50 | Cur lr: 0.001000 | Train Loss: 2.6549
+Epoch    4/  50 | Val Loss: 2.6628
+2026-07-30 11:06:14.653634
+Epoch    5/  50 | Cur lr: 0.001000 | Train Loss: 2.6539
+2026-07-30 11:06:23.647459
+Epoch    6/  50 | Cur lr: 0.001000 | Train Loss: 2.6454
+Epoch    6/  50 | Val Loss: 2.6629
+2026-07-30 11:06:33.620844
+Epoch    7/  50 | Cur lr: 0.001000 | Train Loss: 2.6473
+2026-07-30 11:06:42.600225
+Epoch    8/  50 | Cur lr: 0.001000 | Train Loss: 2.6496
+Epoch    8/  50 | Val Loss: 2.6672
+2026-07-30 11:06:52.528228
+Epoch    9/  50 | Cur lr: 0.001000 | Train Loss: 2.6454
+2026-07-30 11:07:01.542825
+Epoch   10/  50 | Cur lr: 0.000999 | Train Loss: 2.6410
+Epoch   10/  50 | Val Loss: 2.6625
+2026-07-30 11:07:11.494870
+Epoch   11/  50 | Cur lr: 0.000996 | Train Loss: 2.6424
+2026-07-30 11:07:20.528507
+Epoch   12/  50 | Cur lr: 0.000991 | Train Loss: 2.6449
+Epoch   12/  50 | Val Loss: 2.6763
+2026-07-30 11:07:30.483676
+Epoch   13/  50 | Cur lr: 0.000984 | Train Loss: 2.6391
+2026-07-30 11:07:39.481875
+Epoch   14/  50 | Cur lr: 0.000976 | Train Loss: 2.6400
+Epoch   14/  50 | Val Loss: 2.6804
+2026-07-30 11:07:49.426052
+Epoch   15/  50 | Cur lr: 0.000965 | Train Loss: 2.6511
+2026-07-30 11:07:58.414689
+Epoch   16/  50 | Cur lr: 0.000952 | Train Loss: 2.6379
+Epoch   16/  50 | Val Loss: 2.6653
+2026-07-30 11:08:08.580807
+Epoch   17/  50 | Cur lr: 0.000938 | Train Loss: 2.6426
+2026-07-30 11:08:17.566107
+Epoch   18/  50 | Cur lr: 0.000922 | Train Loss: 2.6352
+Epoch   18/  50 | Val Loss: 2.6650
+2026-07-30 11:08:27.502400
+Epoch   19/  50 | Cur lr: 0.000905 | Train Loss: 2.6401
+2026-07-30 11:08:36.519718
+Epoch   20/  50 | Cur lr: 0.000885 | Train Loss: 2.6283
+Epoch   20/  50 | Val Loss: 2.6681
+2026-07-30 11:08:46.446045
+Epoch   21/  50 | Cur lr: 0.000864 | Train Loss: 2.6364
+2026-07-30 11:08:55.448544
+Epoch   22/  50 | Cur lr: 0.000842 | Train Loss: 2.6350
+Epoch   22/  50 | Val Loss: 2.6648
+2026-07-30 11:09:05.405092
+Epoch   23/  50 | Cur lr: 0.000819 | Train Loss: 2.6456
+2026-07-30 11:09:14.387214
+Epoch   24/  50 | Cur lr: 0.000794 | Train Loss: 2.6280
+Epoch   24/  50 | Val Loss: 2.6609
+>>> Saved best model at epoch 24 with val loss 2.6609
+2026-07-30 11:09:24.468721
+Epoch   25/  50 | Cur lr: 0.000768 | Train Loss: 2.6294
+2026-07-30 11:09:33.475735
+Epoch   26/  50 | Cur lr: 0.000741 | Train Loss: 2.6235
+Epoch   26/  50 | Val Loss: 2.6638
+2026-07-30 11:09:43.390956
+Epoch   27/  50 | Cur lr: 0.000713 | Train Loss: 2.6432
+2026-07-30 11:09:52.409265
+Epoch   28/  50 | Cur lr: 0.000684 | Train Loss: 2.6293
+Epoch   28/  50 | Val Loss: 2.6628
+2026-07-30 11:10:02.375440
+Epoch   29/  50 | Cur lr: 0.000655 | Train Loss: 2.6217
+2026-07-30 11:10:11.394612
+Epoch   30/  50 | Cur lr: 0.000624 | Train Loss: 2.6294
+Epoch   30/  50 | Val Loss: 2.6645
+2026-07-30 11:10:21.328129
+Epoch   31/  50 | Cur lr: 0.000594 | Train Loss: 2.6297
+2026-07-30 11:10:30.339255
+Epoch   32/  50 | Cur lr: 0.000563 | Train Loss: 2.6358
+Epoch   32/  50 | Val Loss: 2.6627
+2026-07-30 11:10:40.287554
+Epoch   33/  50 | Cur lr: 0.000531 | Train Loss: 2.6269
+2026-07-30 11:10:49.299359
+Epoch   34/  50 | Cur lr: 0.000500 | Train Loss: 2.6377
+Epoch   34/  50 | Val Loss: 2.6637
+2026-07-30 11:10:59.231144
+Epoch   35/  50 | Cur lr: 0.000469 | Train Loss: 2.6290
+2026-07-30 11:11:08.221983
+Epoch   36/  50 | Cur lr: 0.000437 | Train Loss: 2.6314
+Epoch   36/  50 | Val Loss: 2.6610
+2026-07-30 11:11:18.138173
+Epoch   37/  50 | Cur lr: 0.000406 | Train Loss: 2.6219
+2026-07-30 11:11:27.143896
+Epoch   38/  50 | Cur lr: 0.000376 | Train Loss: 2.6158
+Epoch   38/  50 | Val Loss: 2.6665
+2026-07-30 11:11:37.101715
+Epoch   39/  50 | Cur lr: 0.000345 | Train Loss: 2.6294
+2026-07-30 11:11:46.098488
+Epoch   40/  50 | Cur lr: 0.000316 | Train Loss: 2.6262
+Epoch   40/  50 | Val Loss: 2.6644
+2026-07-30 11:11:56.046507
+Epoch   41/  50 | Cur lr: 0.000287 | Train Loss: 2.6261
+2026-07-30 11:12:05.072488
+Epoch   42/  50 | Cur lr: 0.000259 | Train Loss: 2.6184
+Epoch   42/  50 | Val Loss: 2.6673
+2026-07-30 11:12:15.067744
+Epoch   43/  50 | Cur lr: 0.000232 | Train Loss: 2.6356
+2026-07-30 11:12:24.064483
+Epoch   44/  50 | Cur lr: 0.000206 | Train Loss: 2.6169
+Epoch   44/  50 | Val Loss: 2.6642
+2026-07-30 11:12:34.008754
+Epoch   45/  50 | Cur lr: 0.000181 | Train Loss: 2.6170
+2026-07-30 11:12:42.992257
+Epoch   46/  50 | Cur lr: 0.000158 | Train Loss: 2.6262
+Epoch   46/  50 | Val Loss: 2.6692
+2026-07-30 11:12:52.967794
+Epoch   47/  50 | Cur lr: 0.000136 | Train Loss: 2.6011
+2026-07-30 11:13:01.963161
+Epoch   48/  50 | Cur lr: 0.000115 | Train Loss: 2.6204
+Epoch   48/  50 | Val Loss: 2.6661
+2026-07-30 11:13:11.914152
+Epoch   49/  50 | Cur lr: 0.000095 | Train Loss: 2.6331
+2026-07-30 11:13:20.891759
+Epoch   50/  50 | Cur lr: 0.000078 | Train Loss: 2.6211
+Epoch   50/  50 | Val Loss: 2.6655
+2026-07-30 11:13:30.832663
+Best model saved at epoch 24 with val loss 2.6609

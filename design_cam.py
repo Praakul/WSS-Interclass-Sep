@@ -7,6 +7,8 @@ from tqdm import tqdm
 from skimage import io
 from skimage import img_as_ubyte
 import torch
+import matplotlib
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from evaluation import *
 from utils import * 
@@ -115,6 +117,9 @@ class Design_CAM(object):
         csv_file = open(csv_path, "w+")
         csv_file.writelines("Img Name, Core Dice, Core IoU, Core HD95, Edema Dice, Edema IoU, Edema HD95\n")
         csv_file.close()
+        
+        img_save_dir = os.path.join(self.save_dir, "images")
+        os.makedirs(img_save_dir, exist_ok=True)
 
         test_bar = tqdm(loader)
 
@@ -157,6 +162,23 @@ class Design_CAM(object):
                         final_seg = np.zeros_like(gt)
                     result = compute_seg_metrics(gt, final_seg)
                     results[class_name] = result
+
+                    # Save visual samples
+                    # Only save slices that actually have ground truth or predictions to avoid 100+ blank images
+                    if gt.max() > 0 or final_seg.max() > 0:
+                        fig, axes = plt.subplots(1, 4, figsize=(12, 3))
+                        axes[0].imshow(input_image.numpy()[:,:,0], cmap='gray')
+                        axes[0].set_title(f"Input ({img_name})")
+                        axes[1].imshow(gt, cmap='gray')
+                        axes[1].set_title(f"GT {class_name}")
+                        axes[2].imshow(ame_map[i], cmap='jet')
+                        axes[2].set_title(f"CAM {class_name}")
+                        axes[3].imshow(final_seg, cmap='gray')
+                        axes[3].set_title(f"Pred {class_name}")
+                        for ax in axes: ax.axis('off')
+                        plt.tight_layout()
+                        plt.savefig(os.path.join(img_save_dir, f"{img_name}_{class_name}.png"))
+                        plt.close(fig)
 
                 csv_file = open(csv_path, "a")
                 csv_file.writelines(f"{img_name}, {results['core']['Dice']:.3f}, {results['core']['IoU']:.3f}, {results['core']['HD95']:.3f}, {results['edema']['Dice']:.3f}, {results['edema']['IoU']:.3f}, {results['edema']['HD95']:.3f}\n")

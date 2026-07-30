@@ -67,6 +67,7 @@ def main():
     
     args.bin_pretrained_path = os.path.join(args.project_path, 'train_record', 'binary_clstrain', 'binary_classifier.pth')
 
+
     bin_score_model_path=train_model(args, train_df, val_df, binary_config, task='binary')
     
     # --- Multiclass Training ---

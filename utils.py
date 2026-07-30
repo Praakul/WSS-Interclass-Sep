@@ -3,6 +3,8 @@ import os
 import torch
 import random
 import numpy as np
+import matplotlib
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 def set_seed(seed):
