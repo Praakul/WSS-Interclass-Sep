@@ -18,7 +18,7 @@ Due to computational constraints, I have tested the presented approach using a s
 
 ### Observations and Samples
 
-- Despite using only 6 subjects (representing just ~1.6% of the original training data), the obtained Edema Dice score **0.730**, which is pretty close to what authors obtained **0.745** using 237 subjects. This shows that the proposed **Binary-Guided Structural Prior** requires less data to successfully learn and localize the macroscopic edema structure without any pixel-level supervision. This might also be because of the contrastive pretraining.
+- Despite using only 6 subjects (representing just ~1.6% of the original training data), the obtained Edema Dice score **0.730**, which is pretty close to what authors obtained **0.745** using 237 subjects. This shows that the proposed **Binary-Guided Structural Prior** requires less data to successfully learn and localize the macroscopic edema structure without any pixel-level supervision. I believe this is largely because of the contrastive pretraining.
 
 - Very low performance on tumor core indicates 6 subjects is not enough to learn the detailed tumor structures.
 
