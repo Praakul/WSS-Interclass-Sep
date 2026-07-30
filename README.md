@@ -11,10 +11,10 @@ Due to computational constraints, I have tested the presented approach using a s
 
 | Metric | Subset Run (6 Subjects) | Full Paper Results (237 Subjects) |
 | :--- | :---: | :---: |
-| **Tumor Core Dice** | 0.665 | **0.766** |
+| **Tumor Core Dice** | 0.665 | 0.766 |
 | **Tumor Core IoU** | 0.665 | - |
-| **Tumor Core HD95** | 125.18 mm | **55.09 mm** |
-| **Edema Dice** | 0.730 | **0.745** |
+| **Tumor Core HD95** | 125.18 mm | 55.09 mm |
+| **Edema Dice** | **0.730** | **0.745** |
 
 ### Observations and Samples
 
